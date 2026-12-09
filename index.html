@@ -1,0 +1,2304 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =====================================================================
+       SEO & META TAGS — EDIT PLACEHOLDERS FOR YOUR CITY / DOMAIN
+       ===================================================================== -->
+  <title>Back-stage Detailing | Car Wash &amp; Automotive Detailing Australia</title>
+  <meta
+    name="description"
+    content="Every car deserves its moment in the spotlight. Premium car washing, paint correction, ceramic coating, and interior detailing across Your City &amp; surrounding suburbs."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0A0A0C" />
+
+  <!-- Open Graph / Social Share Tags (Update og:url and og:image when live) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:site_name" content="Back-stage Detailing" />
+  <meta property="og:title" content="Back-stage Detailing | Every Car Deserves Its Moment in the Spotlight" />
+  <meta
+    property="og:description"
+    content="Showroom shine, every time. Book hand washes, interior deep cleans, paint correction, and ceramic coating with Back-stage Detailing."
+  />
+  <!-- PLACEHOLDER: Replace with your live domain URL and absolute social image URL -->
+  <meta property="og:url" content="https://yourdomain.com.au/" />
+  <meta property="og:image" content="/src/assets/images/hero_stage_car_1796815217285.jpg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Back-stage Detailing | Car Wash &amp; Automotive Detailing" />
+  <meta
+    name="twitter:description"
+    content="Every car deserves its moment in the spotlight. Premium Australian car wash, paint correction, and ceramic coating."
+  />
+
+  <!-- Schema.org LocalBusiness / AutoWash JSON-LD (Edit placeholders below) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["AutoWash", "LocalBusiness"],
+    "name": "Back-stage Detailing",
+    "description": "Premium car wash and automotive detailing service. Every car deserves its moment in the spotlight.",
+    "slogan": "Every car deserves its moment in the spotlight.",
+    "telephone": "+61421501803",
+    "email": "info@yourdomain.com.au",
+    "url": "https://yourdomain.com.au/",
+    "priceRange": "$$",
+    "currenciesAccepted": "AUD",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Your City & surrounding suburbs, Australia"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "PLACEHOLDER: Your Street Address or Mobile Base",
+      "addressLocality": "PLACEHOLDER: Your City",
+      "addressRegion": "PLACEHOLDER: State (e.g. NSW, VIC, QLD)",
+      "postalCode": "0000",
+      "addressCountry": "AU"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Oswald (Headings), Playfair Display (Italic accents), Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stage: {
+              bg: '#0A0A0C',
+              card: '#15151A',
+              elevated: '#1C1C23',
+              gold: '#F5B83D',
+              'gold-light': '#FFD87A',
+              ivory: '#F5F2EA',
+              muted: '#A3A098',
+              crimson: '#B3202A'
+            }
+          },
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-stage: #0A0A0C;
+      --bg-card: #15151A;
+      --accent-gold: #F5B83D;
+      --accent-gold-light: #FFD87A;
+      --text-ivory: #F5F2EA;
+      --text-muted: #A3A098;
+      --accent-crimson: #B3202A;
+    }
+
+    html {
+      background-color: var(--bg-stage);
+      color: var(--text-ivory);
+      scroll-padding-top: 5rem;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: var(--bg-stage);
+      color: var(--text-ivory);
+      overflow-x: hidden;
+      letter-spacing: 0.01em;
+    }
+
+    .font-display-heading {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-wrap: balance;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Warm Gold Gradient Text & Buttons */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #FFD87A 0%, #F5B83D 55%, #D99B26 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #FFD87A 0%, #F5B83D 100%);
+      color: #0A0A0C;
+      box-shadow: 0 0 24px rgba(245, 184, 61, 0.22);
+      transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 32px rgba(245, 184, 61, 0.42);
+      filter: brightness(1.04);
+    }
+
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    /* Subtle Card Lift */
+    .stage-card {
+      background-color: #15151A;
+      border: 1px solid rgba(245, 242, 234, 0.08);
+      transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .stage-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245, 184, 61, 0.38);
+      box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.75), 0 0 24px -8px rgba(245, 184, 61, 0.14);
+    }
+
+    /* Spotlight Beams in Hero */
+    .spotlight-beam-left {
+      background: conic-gradient(from 155deg at 22% -10%, rgba(255, 216, 122, 0.16) 0deg, rgba(245, 184, 61, 0.06) 18deg, transparent 36deg);
+      animation: beamSwayLeft 9s ease-in-out infinite alternate;
+    }
+
+    .spotlight-beam-right {
+      background: conic-gradient(from 185deg at 78% -10%, transparent 0deg, rgba(245, 184, 61, 0.05) 16deg, rgba(255, 216, 122, 0.15) 34deg, transparent 48deg);
+      animation: beamSwayRight 11s ease-in-out infinite alternate;
+    }
+
+    @keyframes beamSwayLeft {
+      0% { opacity: 0.72; transform: rotate(-1.5deg); }
+      100% { opacity: 1; transform: rotate(1.5deg); }
+    }
+
+    @keyframes beamSwayRight {
+      0% { opacity: 0.95; transform: rotate(1.5deg); }
+      100% { opacity: 0.68; transform: rotate(-1.5deg); }
+    }
+
+    /* Marquee Bulb Divider Track */
+    .marquee-bulbs {
+      height: 6px;
+      width: 100%;
+      background-image: radial-gradient(circle, rgba(245, 184, 61, 0.7) 1.5px, transparent 2px);
+      background-size: 22px 6px;
+      background-repeat: repeat-x;
+      opacity: 0.55;
+    }
+
+    .marquee-border-top {
+      background-image: radial-gradient(circle, rgba(255, 216, 122, 0.85) 1.5px, transparent 2px);
+      background-size: 16px 4px;
+      background-repeat: repeat-x;
+      height: 4px;
+    }
+
+    /* Theatrical Curtain Reveal on Load (Compositor-only transform) */
+    #curtain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      pointer-events: none;
+    }
+
+    .curtain-panel {
+      width: 50%;
+      height: 100%;
+      background:
+        repeating-linear-gradient(
+          90deg,
+          rgba(179, 32, 42, 0.35) 0px,
+          rgba(32, 6, 9, 0.96) 28px,
+          rgba(10, 10, 12, 0.98) 54px,
+          rgba(110, 16, 24, 0.45) 78px
+        ),
+        linear-gradient(180deg, #1E070A 0%, #0A0A0C 100%);
+      transition: transform 950ms cubic-bezier(0.77, 0, 0.175, 1), opacity 400ms ease 650ms;
+      will-change: transform, opacity;
+    }
+
+    .curtain-panel-left {
+      border-right: 2px solid rgba(245, 184, 61, 0.55);
+      transform: translateX(0);
+    }
+
+    .curtain-panel-right {
+      border-left: 2px solid rgba(245, 184, 61, 0.55);
+      transform: translateX(0);
+    }
+
+    #curtain-overlay.is-open .curtain-panel-left {
+      transform: translateX(-102%);
+      opacity: 0;
+    }
+
+    #curtain-overlay.is-open .curtain-panel-right {
+      transform: translateX(102%);
+      opacity: 0;
+    }
+
+    /* Scroll Fade-in (Compositor-only) */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Before/After Slider Handle */
+    .ba-slider-container {
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    /* Focus Ring Accessibility */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid #F5B83D;
+      outline-offset: 2px;
+    }
+
+    /* Respect prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto !important;
+      }
+      #curtain-overlay {
+        display: none !important;
+      }
+      .spotlight-beam-left,
+      .spotlight-beam-right {
+        animation: none !important;
+      }
+      .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .stage-card,
+      .btn-gold {
+        transition: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-stage-bg text-stage-ivory antialiased selection:bg-stage-gold selection:text-stage-bg">
+
+  <!-- =====================================================================
+       THEATRICAL CURTAIN REVEAL OVERLAY (Automatically opens on page load)
+       Disabled automatically if prefers-reduced-motion: reduce is active.
+       ===================================================================== -->
+  <div id="curtain-overlay" aria-hidden="true">
+    <div class="curtain-panel curtain-panel-left"></div>
+    <div class="curtain-panel curtain-panel-right"></div>
+  </div>
+
+  <!-- =====================================================================
+       1. STICKY NAVBAR (3-Zone Top Bar Contract)
+       ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-stage-bg/90 backdrop-blur-md border-b border-stage-ivory/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 lg:gap-8">
+
+      <!-- Zone 1: Brand Wordmark / Logo Placeholder -->
+      <a
+        href="#home"
+        class="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
+        aria-label="Back-stage Detailing Home"
+      >
+        <!-- =================================================================
+             LOGO PLACEHOLDER:
+             To use your own logo file, remove 'hidden' from the <img> below,
+             update src="logo.png", and add 'hidden' to the text mark div.
+             ================================================================= -->
+        <img
+          src="logo.png"
+          alt="Back-stage Detailing logo"
+          class="hidden h-9 w-auto object-contain"
+        />
+
+        <!-- Default Typographic Wordmark + Spotlight Star Emblem -->
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-stage-card border border-stage-gold/35 text-stage-gold shrink-0" aria-hidden="true">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.6 8.6L21.5 9.2L16.2 13.8L17.9 20.6L12 16.9L6.1 20.6L7.8 13.8L2.5 9.2L9.4 8.6L12 2Z" />
+          </svg>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="font-display font-bold text-lg tracking-[0.14em] text-stage-ivory group-hover:text-stage-gold-light transition-colors uppercase">
+            BACK-STAGE
+          </span>
+          <span class="text-[9px] font-medium tracking-[0.34em] text-stage-gold uppercase mt-0.5">
+            DETAILING
+          </span>
+        </span>
+      </a>
+
+      <!-- Zone 2: Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 text-sm font-medium text-stage-muted">
+        <a href="#home" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">Home</a>
+        <a href="#services" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">Services</a>
+        <a href="#packages" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">Packages</a>
+        <a href="#gallery" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">Gallery</a>
+        <a href="#reviews" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">Reviews</a>
+        <a href="#faq" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">FAQ</a>
+        <a href="#contact" class="hover:text-stage-gold-light transition-colors whitespace-nowrap shrink-0 py-1">Contact</a>
+      </nav>
+
+      <!-- Zone 3: Primary CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3 shrink-0">
+        <a
+          href="#contact"
+          class="btn-gold inline-flex items-center justify-center px-4 py-2 rounded font-display font-semibold text-sm tracking-wider uppercase whitespace-nowrap shrink-0 min-h-[40px]"
+        >
+          Book Now
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-stage-ivory/15 bg-stage-card text-stage-ivory hover:border-stage-gold/50 transition-colors"
+          aria-controls="mobile-nav-drawer"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav
+      id="mobile-nav-drawer"
+      aria-label="Mobile Navigation"
+      class="hidden lg:hidden bg-stage-card border-t border-stage-ivory/10 px-4 py-4 space-y-1"
+    >
+      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">Home</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">Services</a>
+      <a href="#packages" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">Packages</a>
+      <a href="#gallery" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">Gallery</a>
+      <a href="#reviews" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">Reviews</a>
+      <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">FAQ</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded text-sm font-medium text-stage-ivory hover:bg-stage-elevated hover:text-stage-gold">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =====================================================================
+         2. HERO SECTION
+         ===================================================================== -->
+    <section id="home" class="relative overflow-hidden bg-stage-bg">
+      <!-- Background Stage Photo + Contrast Scrim -->
+      <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <div class="w-full h-full bg-gradient-to-br from-stage-card via-stage-bg to-black">
+          <img
+            src="/src/assets/images/hero_stage_car_1796815217285.jpg"
+            alt="Sports coupe illuminated centre-stage under warm spotlights inside Back-stage Detailing"
+            class="w-full h-full object-cover object-center opacity-55"
+            referrerPolicy="no-referrer"
+          />
+        </div>
+        <!-- Measured scrim for guaranteed >= 4.5:1 legibility -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0C] via-[#0A0A0C]/80 to-[#0A0A0C]/45"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0C] via-transparent to-[#0A0A0C]/65"></div>
+        <!-- Theatrical Spotlight Beams -->
+        <div class="spotlight-beam-left absolute inset-0"></div>
+        <div class="spotlight-beam-right absolute inset-0"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-36">
+        <div class="max-w-2xl">
+          <!-- Playfair Display Italic Tagline -->
+          <p class="font-serif italic text-stage-gold-light text-lg sm:text-xl mb-4">
+            “Every car deserves its moment in the spotlight.”
+          </p>
+
+          <!-- Main Headline -->
+          <h1 class="font-display-heading font-bold text-4xl sm:text-5xl lg:text-[64px] leading-[1.03] text-stage-ivory mb-6">
+            Step Into the <span class="text-gold-gradient">Spotlight.</span>
+          </h1>
+
+          <!-- Subheading (Populated cleanly with editable service area & model) -->
+          <p class="text-base sm:text-lg text-stage-ivory/85 leading-relaxed mb-8 max-w-xl">
+            Premium car washing, deep interior restoration, paint correction, and ceramic protection crafted for discerning drivers across
+            <span data-config="serviceArea" class="text-stage-ivory font-medium">Your City &amp; surrounding suburbs</span>.
+            <span data-config="serviceModel" class="text-stage-gold-light font-medium">Book your detail</span> for a true red-carpet finish.
+          </p>
+
+          <!-- Primary & Secondary Hero CTAs -->
+          <div class="flex flex-wrap items-center gap-4 mb-10">
+            <a
+              href="#contact"
+              class="btn-gold inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded font-display font-semibold text-base tracking-wider uppercase whitespace-nowrap min-h-[48px]"
+            >
+              <span>Book a Detail</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+              </svg>
+            </a>
+
+            <a
+              href="tel:+61421501803"
+              data-config-href="phoneHref"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded border border-stage-gold/45 bg-stage-card/85 text-stage-ivory hover:border-stage-gold hover:text-stage-gold-light transition-colors font-display font-semibold text-base tracking-wider uppercase whitespace-nowrap min-h-[48px]"
+            >
+              <svg class="w-4 h-4 text-stage-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+              </svg>
+              <span>Call <span data-config="phoneDisplay" class="tabular-nums">0421 501 803</span></span>
+            </a>
+          </div>
+
+          <!-- Trust Markers (Clean unboxed typography per Zero-Pill discipline) -->
+          <div class="pt-6 border-t border-stage-ivory/15 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-stage-muted">
+            <span class="text-stage-ivory/90 font-medium">Premium Products</span>
+            <span aria-hidden="true" class="text-stage-gold">·</span>
+            <span class="text-stage-ivory/90 font-medium">Attention to Detail</span>
+            <span aria-hidden="true" class="text-stage-gold">·</span>
+            <span class="text-stage-ivory/90 font-medium">Satisfaction Guaranteed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee Bulb Divider -->
+      <div class="marquee-bulbs" aria-hidden="true"></div>
+    </section>
+
+    <!-- =====================================================================
+         3. SERVICES ("NOW SHOWING")
+         ===================================================================== -->
+    <section id="services" class="py-20 sm:py-24 bg-stage-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal-on-scroll flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+              Now Showing
+            </p>
+            <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory">
+              Signature Detailing <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">services</span>
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-stage-muted max-w-md leading-relaxed">
+            Every vehicle receives pH-neutral chemistry, fresh microfibre towels, and methodical craftsmanship tailored to Australian roads and sun.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Service 1 -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 6.4 6 10.5a6 6 0 11-12 0C6 9.4 12 3 12 3z" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">01</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Hand Wash &amp; Dry
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Snow foam pre-wash, gentle two-bucket contact wash, wheel barrels, arches, and plush blower-assisted microfibre dry for swirl-free gloss.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Hand Wash & Dry"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 17l6-6m0 0l2-7 5 5-7 2zm0 0l4 4m4 3H5" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">02</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Interior Deep Clean
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Thorough vacuuming, steam sanitisation, carpet and fabric extraction, leather cleansing with satin conditioning, and streak-free interior glass.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Interior Deep Clean"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.1 5.6L20 9.3l-4.4 4.1 1.3 5.9L12 16.4l-4.9 2.9 1.3-5.9L4 9.3l5.9-.7L12 3z" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">03</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Full Interior + Exterior Detail
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Our complete cabin and bodywork reset: iron decontamination, clay bar treatment, gloss sealant, and full interior rejuvenation from roof lining to sills.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Full Interior + Exterior Detail"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="7" />
+                    <circle cx="12" cy="12" r="2.5" />
+                    <path stroke-linecap="round" d="M12 2v3m0 14v3M2 12h3m14 0h3" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">04</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Paint Correction &amp; Polish
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Single or multi-stage machine polishing under high-CRI inspection lighting to permanently remove swirl marks, haze, and light clearcoat defects.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Paint Correction & Polish"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 3.5v5.5c0 4.8-3.4 8.6-8 10-4.6-1.4-8-5.2-8-10V6.5L12 3z" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">05</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Ceramic Coating
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Long-term SiO2 protection engineered for harsh Australian UV rays, bird droppings, and road grime—delivering hydrophobic beading and deep gloss.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Ceramic Coating"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 18a6 6 0 010-12h3c3.3 0 6 2.7 6 6s-2.7 6-6 6H9zm7-9l4-1m-4 4h5m-5 3l4 1" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">06</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Headlight Restoration
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Multi-grit wet sanding, optical polishing, and UV-resistant sealant to eliminate yellowing and oxidation—restoring crisp night visibility and safety.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Headlight Restoration"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         4. PACKAGES (PLACEHOLDER PRICES IN AUD — EASY TO EDIT)
+         ===================================================================== -->
+    <section id="packages" class="py-20 sm:py-24 bg-[#0D0D10]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+          <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+            Box Office Tiers
+          </p>
+          <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory mb-4">
+            Detailing <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">packages</span>
+          </h2>
+          <p class="text-sm sm:text-base text-stage-muted">
+            Transparent AUD pricing with zero hidden extras. Choose the performance tier that matches your vehicle’s condition.
+          </p>
+        </div>
+
+        <!-- =================================================================
+             PRICING PLACEHOLDERS:
+             Edit the amounts below or update PACKAGE_PRICES in the <script>
+             at the bottom of this file. All prices are in AUD.
+             ================================================================= -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+
+          <!-- Tier 1: Opening Act -->
+          <article class="stage-card rounded-lg p-8 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <p class="text-xs font-medium tracking-widest uppercase text-stage-muted mb-1">Essential Care</p>
+              <h3 class="font-display font-bold text-2xl tracking-wide text-stage-ivory uppercase mb-4">
+                Opening Act
+              </h3>
+              <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-stage-ivory/10">
+                <span class="text-xs text-stage-muted uppercase">From</span>
+                <span data-price="openingAct" class="font-display font-bold text-4xl text-stage-gold tabular-nums">$149</span>
+                <span class="text-xs text-stage-muted uppercase">AUD</span>
+              </div>
+
+              <ul class="space-y-3 text-sm text-stage-ivory/90 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Snow foam pre-wash &amp; pH-neutral hand wash</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Wheels, tyres &amp; wheel arches cleaned + satin dressing</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Full cabin vacuum &amp; dashboard wipe-down</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Door jambs wiped &amp; interior/exterior glass polished</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Quick-gloss spray sealant (up to 6 weeks protection)</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-select-service="Opening Act Package"
+              class="w-full py-3 px-4 rounded border border-stage-gold/40 text-stage-ivory hover:border-stage-gold hover:text-stage-gold-light transition-colors font-display font-semibold text-sm tracking-wider uppercase min-h-[44px]"
+            >
+              Book Opening Act
+            </button>
+          </article>
+
+          <!-- Tier 2: Main Stage (Most Popular) -->
+          <article class="relative stage-card rounded-lg overflow-hidden border-stage-gold/60 shadow-[0_0_40px_rgba(245,184,61,0.12)] flex flex-col justify-between reveal-on-scroll">
+            <div class="marquee-border-top w-full" aria-hidden="true"></div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <p class="text-xs font-medium tracking-widest uppercase text-stage-gold-light">Premium Reset</p>
+                  <span class="px-2.5 py-0.5 rounded-sm bg-stage-crimson text-stage-ivory text-[11px] font-display tracking-widest uppercase">
+                    Most Popular
+                  </span>
+                </div>
+                <h3 class="font-display font-bold text-2xl tracking-wide text-stage-ivory uppercase mb-4">
+                  Main Stage
+                </h3>
+                <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-stage-ivory/10">
+                  <span class="text-xs text-stage-muted uppercase">From</span>
+                  <span data-price="mainStage" class="font-display font-bold text-4xl text-gold-gradient tabular-nums">$299</span>
+                  <span class="text-xs text-stage-muted uppercase">AUD</span>
+                </div>
+
+                <ul class="space-y-3 text-sm text-stage-ivory/95 mb-8">
+                  <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    <span>Everything in Opening Act, plus iron &amp; clay bar decon</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    <span>Single-stage gloss enhancement polish for deep clarity</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    <span>6-month ceramic-infused SiO2 paint sealant</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    <span>Deep steam clean of carpets, mats, vents &amp; console</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    <span>Leather deep clean &amp; UV matte conditioning</span>
+                  </li>
+                </ul>
+              </div>
+
+              <button
+                type="button"
+                data-select-service="Main Stage Package"
+                class="btn-gold w-full py-3 px-4 rounded font-display font-semibold text-sm tracking-wider uppercase min-h-[44px]"
+              >
+                Book Main Stage
+              </button>
+            </div>
+          </article>
+
+          <!-- Tier 3: Headliner -->
+          <article class="stage-card rounded-lg p-8 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <p class="text-xs font-medium tracking-widest uppercase text-stage-muted mb-1">Ultimate Protection</p>
+              <h3 class="font-display font-bold text-2xl tracking-wide text-stage-ivory uppercase mb-4">
+                Headliner
+              </h3>
+              <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-stage-ivory/10">
+                <span class="text-xs text-stage-muted uppercase">From</span>
+                <span data-price="headliner" class="font-display font-bold text-4xl text-stage-gold tabular-nums">$599</span>
+                <span class="text-xs text-stage-muted uppercase">AUD</span>
+              </div>
+
+              <ul class="space-y-3 text-sm text-stage-ivory/90 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Full chemical &amp; mechanical paintwork decontamination</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Multi-stage paint correction (removes 85%+ swirl marks)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Pro-grade ceramic coating for paintwork &amp; exterior trim</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Full interior deep clean, extraction &amp; fabric/leather guard</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-4 h-4 text-stage-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>Engine bay dress &amp; hydrophobic windscreen coating</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              data-select-service="Headliner Package"
+              class="w-full py-3 px-4 rounded border border-stage-gold/40 text-stage-ivory hover:border-stage-gold hover:text-stage-gold-light transition-colors font-display font-semibold text-sm tracking-wider uppercase min-h-[44px]"
+            >
+              Book Headliner
+            </button>
+          </article>
+
+        </div>
+
+        <p class="mt-8 text-center text-sm text-stage-muted">
+          Larger vehicles (4WD, vans, utes) may vary.
+          <a href="#contact" class="text-stage-gold hover:text-stage-gold-light underline underline-offset-4 ml-1">
+            Contact us for a custom quote.
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         5. HOW IT WORKS (SHOW PROGRAMME)
+         ===================================================================== -->
+    <section class="py-20 sm:py-24 bg-stage-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+          <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+            The Show Programme
+          </p>
+          <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory">
+            Three acts to a <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">showroom</span> finish
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+          <!-- Step 1 -->
+          <div class="stage-card rounded-lg p-8 relative reveal-on-scroll">
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-serif italic text-stage-gold text-base">Act I</span>
+              <span class="font-display text-xs tracking-[0.25em] text-stage-muted uppercase tabular-nums">01 / 03</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl tracking-wide text-stage-ivory uppercase mb-3">
+              Book
+            </h3>
+            <p class="text-sm text-stage-muted leading-relaxed">
+              Choose your package or individual service online or call us on <span data-config="phoneDisplay" class="text-stage-ivory tabular-nums">0421 501 803</span>. Lock in a time that fits your schedule with clear upfront pricing.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="stage-card rounded-lg p-8 relative reveal-on-scroll">
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-serif italic text-stage-gold text-base">Act II</span>
+              <span class="font-display text-xs tracking-[0.25em] text-stage-muted uppercase tabular-nums">02 / 03</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl tracking-wide text-stage-ivory uppercase mb-3">
+              We Get to Work
+            </h3>
+            <p class="text-sm text-stage-muted leading-relaxed">
+              We inspect every panel under dedicated lighting, then safely wash, decontaminate, deep-clean, polish, and protect every surface inside and out.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="stage-card rounded-lg p-8 relative reveal-on-scroll">
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-serif italic text-stage-gold text-base">Act III</span>
+              <span class="font-display text-xs tracking-[0.25em] text-stage-muted uppercase tabular-nums">03 / 03</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl tracking-wide text-stage-ivory uppercase mb-3">
+              Curtain Up
+            </h3>
+            <p class="text-sm text-stage-muted leading-relaxed">
+              Walk around your vehicle under the final reveal. Crisp paint clarity, spotless cabin surfaces, and after-care advice so the shine stays longer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         6. BEFORE / AFTER GALLERY ("BEHIND THE SCENES")
+         ===================================================================== -->
+    <section id="gallery" class="py-20 sm:py-24 bg-[#0D0D10]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-on-scroll">
+          <div>
+            <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+              Behind the Scenes
+            </p>
+            <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory">
+              Proof under the <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">lights</span>
+            </h2>
+          </div>
+          <p class="text-sm text-stage-muted max-w-md">
+            Drag the divider across the bonnet below to inspect the difference between weathered clearcoat and corrected, ceramic-sealed paintwork.
+          </p>
+        </div>
+
+        <!-- =================================================================
+             PHOTO PLACEHOLDERS:
+             Swap the src="" image paths below with your own before/after
+             and studio photos when ready.
+             ================================================================= -->
+
+        <!-- Interactive Before / After Comparison Slider -->
+        <div class="reveal-on-scroll mb-10">
+          <div
+            id="ba-slider"
+            class="ba-slider-container relative w-full max-w-4xl mx-auto aspect-[16/10] sm:aspect-[16/9] rounded-lg overflow-hidden border border-stage-gold/35 bg-stage-card shadow-2xl"
+            role="region"
+            aria-label="Before and after paint correction comparison"
+          >
+            <!-- AFTER Image (Bottom full layer) -->
+            <div class="absolute inset-0 bg-gradient-to-br from-stage-card to-black">
+              <img
+                src="/src/assets/images/after_mirror_gloss_1796815217988.jpg"
+                alt="After multi-stage paint correction and ceramic coating showing deep mirror gloss"
+                class="w-full h-full object-cover"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+
+            <!-- BEFORE Image (Clipped top layer) -->
+            <div id="ba-before-layer" class="absolute inset-0 bg-gradient-to-br from-stage-card to-black" style="clip-path: inset(0 50% 0 0);">
+              <img
+                src="/src/assets/images/before_paint_swirls_1796815218366.jpg"
+                alt="Before paint correction showing swirl marks, scratches, and water spots under inspection lamp"
+                class="w-full h-full object-cover"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+
+            <!-- Labels -->
+            <span class="pointer-events-none absolute top-4 left-4 px-3 py-1 rounded bg-stage-bg/85 border border-stage-ivory/20 font-display text-xs tracking-widest uppercase text-stage-ivory">
+              Before
+            </span>
+            <span class="pointer-events-none absolute top-4 right-4 px-3 py-1 rounded bg-stage-bg/85 border border-stage-gold/50 font-display text-xs tracking-widest uppercase text-stage-gold-light">
+              After
+            </span>
+
+            <!-- Divider Line + Draggable Handle -->
+            <div
+              id="ba-handle-line"
+              class="pointer-events-none absolute top-0 bottom-0 w-0.5 bg-stage-gold shadow-[0_0_12px_rgba(245,184,61,0.9)]"
+              style="left: 50%;"
+            >
+              <button
+                id="ba-handle-btn"
+                type="button"
+                role="slider"
+                aria-label="Comparison slider"
+                aria-valuemin="5"
+                aria-valuemax="95"
+                aria-valuenow="50"
+                class="pointer-events-auto absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-stage-gold text-stage-bg border-2 border-stage-bg shadow-lg flex items-center justify-center cursor-ew-resize"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-3 3 3 3m8-6l3 3-3 3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <p class="text-center text-xs text-stage-muted mt-3">
+            Paint Correction &amp; Ceramic Sealant · Drag slider or use Left/Right arrow keys
+          </p>
+        </div>
+
+        <!-- 3-Card Studio Detail Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <figure class="stage-card rounded-lg overflow-hidden reveal-on-scroll">
+            <div class="aspect-[4/3] bg-gradient-to-br from-stage-elevated to-stage-bg overflow-hidden">
+              <img
+                src="/src/assets/images/gallery_interior_clean_1796815218003.jpg"
+                alt="Freshly deep-cleaned luxury leather seats and satin conditioned dashboard"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="p-5">
+              <h3 class="font-display font-semibold text-base tracking-wider uppercase text-stage-ivory mb-1">
+                Leather &amp; Cabin Reset
+              </h3>
+              <p class="text-xs text-stage-muted leading-relaxed">
+                Matte, factory-fresh finish with zero greasy residue on trim or seating.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="stage-card rounded-lg overflow-hidden reveal-on-scroll">
+            <div class="aspect-[4/3] bg-gradient-to-br from-stage-elevated to-stage-bg overflow-hidden">
+              <img
+                src="/src/assets/images/gallery_ceramic_beading_1796815218085.jpg"
+                alt="Tight water droplets beading on a dark ceramic-coated car panel"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="p-5">
+              <h3 class="font-display font-semibold text-base tracking-wider uppercase text-stage-ivory mb-1">
+                Hydrophobic Ceramic Shield
+              </h3>
+              <p class="text-xs text-stage-muted leading-relaxed">
+                High-contact water beading that sheds rain, dust, and road film effortlessly.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="stage-card rounded-lg overflow-hidden reveal-on-scroll">
+            <div class="aspect-[4/3] bg-gradient-to-br from-stage-elevated to-stage-bg overflow-hidden">
+              <img
+                src="/src/assets/images/gallery_headlight_clarity_1796815219164.jpg"
+                alt="Crystal-clear restored headlight lens reflecting warm studio light"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="p-5">
+              <h3 class="font-display font-semibold text-base tracking-wider uppercase text-stage-ivory mb-1">
+                Optical Headlight Clarity
+              </h3>
+              <p class="text-xs text-stage-muted leading-relaxed">
+                Oxidation removed and sealed against future UV yellowing.
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         7. WHY CHOOSE US (STATS + 4 BENEFITS)
+         ===================================================================== -->
+    <section class="py-20 sm:py-24 bg-stage-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Stat Counters (PLACEHOLDER METRICS — Edit in HTML or SITE_CONFIG) -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pb-14 mb-14 border-b border-stage-ivory/10 reveal-on-scroll">
+          <div class="bg-stage-card border border-stage-ivory/10 rounded-lg p-7 text-center">
+            <p class="font-display font-bold text-4xl sm:text-5xl text-gold-gradient tabular-nums mb-1">
+              <span class="stat-counter" data-target="500" data-suffix="+">500+</span>
+            </p>
+            <p class="text-sm font-medium text-stage-ivory">Cars Detailed</p>
+            <p class="text-xs text-stage-muted mt-1">Daily drivers to weekend classics</p>
+          </div>
+
+          <div class="bg-stage-card border border-stage-ivory/10 rounded-lg p-7 text-center">
+            <p class="font-display font-bold text-4xl sm:text-5xl text-gold-gradient tabular-nums mb-1">
+              <span>5.0</span> <span class="text-3xl">&#9733;</span>
+            </p>
+            <p class="text-sm font-medium text-stage-ivory">Service Rating</p>
+            <p class="text-xs text-stage-muted mt-1">Trusted local workmanship</p>
+          </div>
+
+          <div class="bg-stage-card border border-stage-ivory/10 rounded-lg p-7 text-center">
+            <p class="font-display font-bold text-4xl sm:text-5xl text-gold-gradient tabular-nums mb-1">
+              <span class="stat-counter" data-target="100" data-suffix="%">100%</span>
+            </p>
+            <p class="text-sm font-medium text-stage-ivory">Satisfaction Commitment</p>
+            <p class="text-xs text-stage-muted mt-1">Walk-around sign-off on every job</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start reveal-on-scroll">
+          <div class="lg:col-span-4">
+            <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+              Backstage Standards
+            </p>
+            <h2 class="font-display-heading font-bold text-3xl sm:text-4xl text-stage-ivory mb-4">
+              Why drivers choose Back-stage Detailing
+            </h2>
+            <p class="text-sm text-stage-muted leading-relaxed">
+              No rushed conveyor belts or harsh tunnel brushes. We treat every vehicle with studio-grade care from the first rinse to the final buff.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="stage-card rounded-lg p-6">
+              <h3 class="font-display font-semibold text-lg tracking-wide uppercase text-stage-gold-light mb-2">
+                Premium Products
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed">
+                Professional pH-neutral shampoos, dedicated wheel cleaners, and UV-resistant dressings safe for delicate clearcoats, satin trims, and perforated leather.
+              </p>
+            </div>
+
+            <div class="stage-card rounded-lg p-6">
+              <h3 class="font-display font-semibold text-lg tracking-wide uppercase text-stage-gold-light mb-2">
+                Meticulous Attention to Detail
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed">
+                Air vents, badge lettering, fuel flaps, and seat rails get the same care as your bonnet—nothing skipped, nothing rushed.
+              </p>
+            </div>
+
+            <div class="stage-card rounded-lg p-6">
+              <h3 class="font-display font-semibold text-lg tracking-wide uppercase text-stage-gold-light mb-2">
+                Transparent Pricing
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed">
+                Clear package inclusions and honest quotes before work starts. If your vehicle needs extra treatment, we discuss it upfront.
+              </p>
+            </div>
+
+            <div class="stage-card rounded-lg p-6">
+              <h3 class="font-display font-semibold text-lg tracking-wide uppercase text-stage-gold-light mb-2">
+                Reliable &amp; Punctual
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed">
+                On-time arrival, clear arrival updates, and dependable turnaround times so you can plan your day without guesswork.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         8. REVIEWS CAROUSEL
+         IMPORTANT: REPLACE THE 3 PLACEHOLDER TESTIMONIALS BELOW WITH REAL
+         CUSTOMER GOOGLE REVIEWS BEFORE LAUNCHING YOUR SITE.
+         ===================================================================== -->
+    <section id="reviews" class="py-20 sm:py-24 bg-[#0D0D10]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12 reveal-on-scroll">
+          <div>
+            <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+              Standing Ovations
+            </p>
+            <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory">
+              Client <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">reviews</span>
+            </h2>
+          </div>
+
+          <!-- PLACEHOLDER LINK: Replace href with your Google Business Profile review URL -->
+          <a
+            href="#contact"
+            data-config-href="googleReviewUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded border border-stage-gold/45 text-stage-gold-light hover:bg-stage-gold hover:text-stage-bg transition-colors font-display text-xs tracking-widest uppercase whitespace-nowrap min-h-[40px]"
+          >
+            <span>Leave us a review</span>
+            <span aria-hidden="true">&#9733;</span>
+          </a>
+        </div>
+
+        <!-- Carousel Container -->
+        <div class="relative stage-card rounded-lg p-7 sm:p-10 reveal-on-scroll" aria-roledescription="carousel" aria-label="Customer testimonials">
+          <div id="reviews-viewport" class="overflow-hidden">
+            <div id="reviews-track" class="flex transition-transform duration-500 ease-out">
+
+              <!-- PLACEHOLDER REVIEW 1: Replace with a real customer review -->
+              <article class="w-full shrink-0 px-1" aria-label="Review 1 of 3">
+                <div class="flex items-center justify-between gap-4 mb-5">
+                  <div class="flex items-center gap-1 text-stage-gold" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="text-xs font-medium text-stage-muted uppercase tracking-wider">
+                    Google Review · Placeholder
+                  </span>
+                </div>
+                <blockquote class="font-serif italic text-lg sm:text-2xl text-stage-ivory leading-relaxed mb-6">
+                  “Booked the Main Stage package for my black SUV after years of automated car washes. Every swirl mark was gone and the interior felt brand new again.”
+                </blockquote>
+                <footer class="text-sm">
+                  <p class="font-semibold text-stage-ivory">Liam T. <span class="text-stage-muted font-normal">— Sample Client Review (Replace)</span></p>
+                  <p class="text-xs text-stage-muted mt-0.5">Main Stage Package · Paint Gloss Enhancement</p>
+                </footer>
+              </article>
+
+              <!-- PLACEHOLDER REVIEW 2: Replace with a real customer review -->
+              <article class="w-full shrink-0 px-1" aria-label="Review 2 of 3">
+                <div class="flex items-center justify-between gap-4 mb-5">
+                  <div class="flex items-center gap-1 text-stage-gold" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="text-xs font-medium text-stage-muted uppercase tracking-wider">
+                    Google Review · Placeholder
+                  </span>
+                </div>
+                <blockquote class="font-serif italic text-lg sm:text-2xl text-stage-ivory leading-relaxed mb-6">
+                  “Super punctual, upfront with pricing, and obsessed with the small stuff—door jambs, air vents, and wheel barrels came up spotless. Looks like it rolled off a showroom floor.”
+                </blockquote>
+                <footer class="text-sm">
+                  <p class="font-semibold text-stage-ivory">Sarah M. <span class="text-stage-muted font-normal">— Sample Client Review (Replace)</span></p>
+                  <p class="text-xs text-stage-muted mt-0.5">Full Interior + Exterior Detail</p>
+                </footer>
+              </article>
+
+              <!-- PLACEHOLDER REVIEW 3: Replace with a real customer review -->
+              <article class="w-full shrink-0 px-1" aria-label="Review 3 of 3">
+                <div class="flex items-center justify-between gap-4 mb-5">
+                  <div class="flex items-center gap-1 text-stage-gold" aria-label="5 out of 5 stars">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                  </div>
+                  <span class="text-xs font-medium text-stage-muted uppercase tracking-wider">
+                    Google Review · Placeholder
+                  </span>
+                </div>
+                <blockquote class="font-serif italic text-lg sm:text-2xl text-stage-ivory leading-relaxed mb-6">
+                  “Had the Headliner ceramic coating and headlight restoration done on my ute. Water literally sheets straight off the panels and night driving is twice as clear.”
+                </blockquote>
+                <footer class="text-sm">
+                  <p class="font-semibold text-stage-ivory">Daniel K. <span class="text-stage-muted font-normal">— Sample Client Review (Replace)</span></p>
+                  <p class="text-xs text-stage-muted mt-0.5">Headliner Package · Headlight Restoration</p>
+                </footer>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="flex items-center justify-between mt-8 pt-5 border-t border-stage-ivory/10">
+            <div class="flex items-center gap-2" role="tablist" aria-label="Select review">
+              <button type="button" data-review-dot="0" aria-label="Show review 1" aria-selected="true" class="review-dot w-7 h-2 rounded-full bg-stage-gold transition-all"></button>
+              <button type="button" data-review-dot="1" aria-label="Show review 2" aria-selected="false" class="review-dot w-2.5 h-2 rounded-full bg-stage-ivory/25 hover:bg-stage-ivory/50 transition-all"></button>
+              <button type="button" data-review-dot="2" aria-label="Show review 3" aria-selected="false" class="review-dot w-2.5 h-2 rounded-full bg-stage-ivory/25 hover:bg-stage-ivory/50 transition-all"></button>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button
+                id="review-prev"
+                type="button"
+                aria-label="Previous review"
+                class="w-10 h-10 rounded border border-stage-ivory/15 bg-stage-bg text-stage-ivory hover:border-stage-gold hover:text-stage-gold transition-colors flex items-center justify-center"
+              >
+                &larr;
+              </button>
+              <button
+                id="review-next"
+                type="button"
+                aria-label="Next review"
+                class="w-10 h-10 rounded border border-stage-ivory/15 bg-stage-bg text-stage-ivory hover:border-stage-gold hover:text-stage-gold transition-colors flex items-center justify-center"
+              >
+                &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         9. FAQ ACCORDION
+         ===================================================================== -->
+    <section id="faq" class="py-20 sm:py-24 bg-stage-bg">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal-on-scroll">
+          <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+            Stage Notes
+          </p>
+          <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory">
+            Frequently asked <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">questions</span>
+          </h2>
+        </div>
+
+        <div class="space-y-3 reveal-on-scroll" id="faq-accordion">
+          <!-- Q1 -->
+          <div class="stage-card rounded-lg overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 min-h-[56px]"
+              aria-expanded="true"
+            >
+              <span class="font-display font-semibold text-base sm:text-lg tracking-wide uppercase text-stage-ivory">
+                How long does a detail take?
+              </span>
+              <span class="faq-icon text-stage-gold text-xl leading-none shrink-0" aria-hidden="true">&minus;</span>
+            </button>
+            <div class="faq-panel px-6 pb-5 text-sm text-stage-muted leading-relaxed">
+              An Opening Act wash and tidy typically takes 1.5 to 2 hours. Our Main Stage detail takes around 3.5 to 5 hours, while full multi-stage paint correction and ceramic coating (Headliner) generally requires a full day so coatings can cure properly.
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="stage-card rounded-lg overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 min-h-[56px]"
+              aria-expanded="false"
+            >
+              <span class="font-display font-semibold text-base sm:text-lg tracking-wide uppercase text-stage-ivory">
+                Do you need water or power on site?
+              </span>
+              <span class="faq-icon text-stage-gold text-xl leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-stage-muted leading-relaxed">
+              Please let us know your setup when booking. If we are visiting your home or workplace, access to a standard power point and tap within 20 metres helps—or let us know in advance if you have limited driveway access so we can plan accordingly.
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="stage-card rounded-lg overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 min-h-[56px]"
+              aria-expanded="false"
+            >
+              <span class="font-display font-semibold text-base sm:text-lg tracking-wide uppercase text-stage-ivory">
+                What is ceramic coating and how long does it last?
+              </span>
+              <span class="faq-icon text-stage-gold text-xl leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-stage-muted leading-relaxed">
+              Ceramic coating is a liquid polymer that bonds chemically to your clearcoat, creating a slick, UV-resistant protective layer. Unlike traditional wax that washes off in weeks, a true ceramic coating lasts 2 to 5+ years with simple pH-neutral maintenance washes.
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="stage-card rounded-lg overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 min-h-[56px]"
+              aria-expanded="false"
+            >
+              <span class="font-display font-semibold text-base sm:text-lg tracking-wide uppercase text-stage-ivory">
+                How often should I get my car detailed?
+              </span>
+              <span class="faq-icon text-stage-gold text-xl leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-stage-muted leading-relaxed">
+              For daily drivers parked outdoors in Australia, a maintenance wash every 2–4 weeks and a full interior and exterior detail every 4–6 months keeps paintwork protected and cabin surfaces fresh.
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="stage-card rounded-lg overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 min-h-[56px]"
+              aria-expanded="false"
+            >
+              <span class="font-display font-semibold text-base sm:text-lg tracking-wide uppercase text-stage-ivory">
+                Which areas do you service?
+              </span>
+              <span class="faq-icon text-stage-gold text-xl leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-stage-muted leading-relaxed">
+              We currently service <span data-config="serviceArea" class="text-stage-ivory">Your City &amp; surrounding suburbs</span>. Not sure if your suburb is covered? Call or text us on <span data-config="phoneDisplay" class="text-stage-ivory tabular-nums">0421 501 803</span> and we will confirm straight away.
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="stage-card rounded-lg overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 min-h-[56px]"
+              aria-expanded="false"
+            >
+              <span class="font-display font-semibold text-base sm:text-lg tracking-wide uppercase text-stage-ivory">
+                How do I prepare my vehicle?
+              </span>
+              <span class="faq-icon text-stage-gold text-xl leading-none shrink-0" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-stage-muted leading-relaxed">
+              Simply remove personal belongings, child seats (if you want beneath them deep-cleaned), and valuables from the cabin, boot, and centre console. We take care of everything else.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bulbs" aria-hidden="true"></div>
+
+    <!-- =====================================================================
+         10. CONTACT / BOOKING SECTION
+         ===================================================================== -->
+    <section id="contact" class="py-20 sm:py-24 bg-[#0D0D10]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 reveal-on-scroll">
+          <p class="font-display text-xs tracking-[0.28em] text-stage-gold uppercase mb-2">
+            Reserve Your Slot
+          </p>
+          <h2 class="font-display-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-stage-ivory">
+            Book your <span class="font-serif italic font-normal text-stage-gold-light lowercase tracking-normal">detail</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Booking Form (Left 7 cols) -->
+          <div class="lg:col-span-7 stage-card rounded-lg p-6 sm:p-8 reveal-on-scroll">
+            <form id="booking-form" novalidate class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="booking-name" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                    Full Name <span class="text-stage-gold">*</span>
+                  </label>
+                  <input
+                    id="booking-name"
+                    name="name"
+                    type="text"
+                    required
+                    autocomplete="name"
+                    placeholder="e.g. Alex Morgan"
+                    class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory placeholder:text-stage-muted/60 focus:border-stage-gold focus:outline-none"
+                  />
+                  <p id="error-name" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+                </div>
+
+                <div>
+                  <label for="booking-phone" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                    Phone Number <span class="text-stage-gold">*</span>
+                  </label>
+                  <input
+                    id="booking-phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    autocomplete="tel"
+                    placeholder="e.g. 0421 501 803"
+                    class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory placeholder:text-stage-muted/60 focus:border-stage-gold focus:outline-none tabular-nums"
+                  />
+                  <p id="error-phone" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="booking-email" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                    Email Address <span class="text-stage-gold">*</span>
+                  </label>
+                  <input
+                    id="booking-email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    placeholder="you@example.com.au"
+                    class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory placeholder:text-stage-muted/60 focus:border-stage-gold focus:outline-none"
+                  />
+                  <p id="error-email" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+                </div>
+
+                <div>
+                  <label for="booking-vehicle" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                    Vehicle Make / Model / Year <span class="text-stage-gold">*</span>
+                  </label>
+                  <input
+                    id="booking-vehicle"
+                    name="vehicle"
+                    type="text"
+                    required
+                    placeholder="e.g. 2023 Mazda CX-5"
+                    class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory placeholder:text-stage-muted/60 focus:border-stage-gold focus:outline-none"
+                  />
+                  <p id="error-vehicle" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="booking-service" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                    Service or Package <span class="text-stage-gold">*</span>
+                  </label>
+                  <select
+                    id="booking-service"
+                    name="service"
+                    required
+                    class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory focus:border-stage-gold focus:outline-none"
+                  >
+                    <option value="">Select a service or package...</option>
+                    <option value="Opening Act Package">Opening Act Package (Essential)</option>
+                    <option value="Main Stage Package">Main Stage Package (Most Popular)</option>
+                    <option value="Headliner Package">Headliner Package (Ultimate)</option>
+                    <option value="Hand Wash & Dry">Hand Wash &amp; Dry</option>
+                    <option value="Interior Deep Clean">Interior Deep Clean</option>
+                    <option value="Full Interior + Exterior Detail">Full Interior + Exterior Detail</option>
+                    <option value="Paint Correction & Polish">Paint Correction &amp; Polish</option>
+                    <option value="Ceramic Coating">Ceramic Coating</option>
+                    <option value="Headlight Restoration">Headlight Restoration</option>
+                  </select>
+                  <p id="error-service" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+                </div>
+
+                <div>
+                  <label for="booking-date" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                    Preferred Date <span class="text-stage-gold">*</span>
+                  </label>
+                  <input
+                    id="booking-date"
+                    name="date"
+                    type="date"
+                    required
+                    class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory focus:border-stage-gold focus:outline-none tabular-nums"
+                  />
+                  <p id="error-date" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+                </div>
+              </div>
+
+              <div>
+                <label for="booking-suburb" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                  Suburb / Address <span class="text-stage-gold">*</span>
+                </label>
+                <input
+                  id="booking-suburb"
+                  name="suburb"
+                  type="text"
+                  required
+                  autocomplete="street-address"
+                  placeholder="Suburb or street address"
+                  class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory placeholder:text-stage-muted/60 focus:border-stage-gold focus:outline-none"
+                />
+                <p id="error-suburb" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="booking-message" class="block text-xs font-medium uppercase tracking-wider text-stage-ivory mb-1.5">
+                  Notes or Vehicle Condition (Optional)
+                </label>
+                <textarea
+                  id="booking-message"
+                  name="message"
+                  rows="3"
+                  placeholder="Let us know about pet hair, stains, swirl marks, or specific requests..."
+                  class="w-full rounded bg-stage-bg border border-stage-ivory/15 px-4 py-3 text-sm text-stage-ivory placeholder:text-stage-muted/60 focus:border-stage-gold focus:outline-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn-gold w-full sm:w-auto px-8 py-3.5 rounded font-display font-semibold text-base tracking-wider uppercase min-h-[48px]"
+              >
+                Request Booking
+              </button>
+            </form>
+
+            <!-- Form Submission Confirmation Box -->
+            <div id="booking-success" class="hidden mt-6 p-5 rounded bg-stage-bg border border-stage-gold/50" role="status" aria-live="polite">
+              <div class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-full bg-stage-gold text-stage-bg flex items-center justify-center shrink-0 mt-0.5 font-bold" aria-hidden="true">&#10003;</span>
+                <div>
+                  <h3 class="font-display font-semibold text-lg uppercase tracking-wide text-stage-gold-light mb-1">
+                    Booking Request Ready
+                  </h3>
+                  <p id="booking-success-summary" class="text-sm text-stage-ivory/90 leading-relaxed mb-3"></p>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <a
+                      id="booking-mailto-fallback"
+                      href="#"
+                      class="btn-gold inline-flex items-center px-4 py-2 rounded font-display text-xs tracking-wider uppercase"
+                    >
+                      Open in Email App
+                    </a>
+                    <a
+                      href="tel:+61421501803"
+                      data-config-href="phoneHref"
+                      class="inline-flex items-center px-4 py-2 rounded border border-stage-ivory/20 text-xs font-display tracking-wider uppercase text-stage-ivory hover:border-stage-gold"
+                    >
+                      Or Call 0421 501 803
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Details Sidebar (Right 5 cols) -->
+          <aside class="lg:col-span-5 space-y-6 reveal-on-scroll">
+            <div class="stage-card rounded-lg p-7 space-y-6">
+              <div>
+                <p class="font-display text-xs tracking-[0.25em] text-stage-gold uppercase mb-1">
+                  Direct Box Office
+                </p>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wide text-stage-ivory">
+                  Get in Touch
+                </h3>
+              </div>
+
+              <div class="space-y-4 text-sm">
+                <div class="pb-4 border-b border-stage-ivory/10">
+                  <p class="text-xs uppercase tracking-wider text-stage-muted mb-1">Phone &amp; SMS</p>
+                  <div class="flex flex-wrap items-center gap-4">
+                    <a
+                      href="tel:+61421501803"
+                      data-config-href="phoneHref"
+                      class="text-lg font-semibold text-stage-gold-light hover:underline tabular-nums"
+                    >
+                      <span data-config="phoneDisplay">0421 501 803</span>
+                    </a>
+                    <a
+                      href="sms:+61421501803"
+                      data-config-href="smsHref"
+                      class="text-xs font-display uppercase tracking-wider px-3 py-1.5 rounded border border-stage-gold/40 text-stage-ivory hover:border-stage-gold"
+                    >
+                      Text Us
+                    </a>
+                  </div>
+                </div>
+
+                <!-- EMAIL PLACEHOLDER: Edit in SITE_CONFIG or directly below -->
+                <div class="pb-4 border-b border-stage-ivory/10">
+                  <p class="text-xs uppercase tracking-wider text-stage-muted mb-1">Email</p>
+                  <a
+                    href="mailto:info@yourdomain.com.au"
+                    data-config-href="emailHref"
+                    data-config="email"
+                    class="text-stage-ivory hover:text-stage-gold-light transition-colors break-all"
+                  >
+                    info@yourdomain.com.au
+                  </a>
+                </div>
+
+                <!-- SERVICE AREA PLACEHOLDER: Edit in SITE_CONFIG -->
+                <div class="pb-4 border-b border-stage-ivory/10">
+                  <p class="text-xs uppercase tracking-wider text-stage-muted mb-1">Service Area</p>
+                  <p data-config="serviceArea" class="text-stage-ivory">
+                    Your City &amp; surrounding suburbs
+                  </p>
+                  <p data-config="serviceModel" class="text-xs text-stage-muted mt-1">
+                    Book your detail
+                  </p>
+                </div>
+
+                <!-- BUSINESS HOURS PLACEHOLDER: Edit in SITE_CONFIG -->
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-stage-muted mb-1.5">Business Hours</p>
+                  <ul data-config-hours class="space-y-1 text-stage-ivory/90 tabular-nums text-xs sm:text-sm">
+                    <li class="flex justify-between gap-4">
+                      <span>Monday – Friday</span>
+                      <span class="text-stage-muted">7:30 am – 6:00 pm</span>
+                    </li>
+                    <li class="flex justify-between gap-4">
+                      <span>Saturday</span>
+                      <span class="text-stage-muted">8:00 am – 4:00 pm</span>
+                    </li>
+                    <li class="flex justify-between gap-4">
+                      <span>Sunday</span>
+                      <span class="text-stage-muted">By Appointment</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       11. FOOTER
+       ===================================================================== -->
+  <footer class="bg-stage-bg border-t border-stage-ivory/10 pt-14 pb-24 sm:pb-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-10 border-b border-stage-ivory/10">
+
+        <!-- Brand Column -->
+        <div class="md:col-span-2">
+          <a href="#home" class="inline-flex items-center gap-2.5 mb-4">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-stage-card border border-stage-gold/35 text-stage-gold" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L14.6 8.6L21.5 9.2L16.2 13.8L17.9 20.6L12 16.9L6.1 20.6L7.8 13.8L2.5 9.2L9.4 8.6L12 2Z" />
+              </svg>
+            </span>
+            <span class="flex flex-col leading-none">
+              <span class="font-display font-bold text-lg tracking-[0.14em] text-stage-ivory uppercase">BACK-STAGE</span>
+              <span class="text-[9px] font-medium tracking-[0.34em] text-stage-gold uppercase mt-0.5">DETAILING</span>
+            </span>
+          </a>
+          <p class="font-serif italic text-stage-gold-light text-sm mb-3">
+            “Every car deserves its moment in the spotlight.”
+          </p>
+          <p class="text-xs text-stage-muted max-w-sm leading-relaxed">
+            Car wash, paint correction, ceramic protection, and interior restoration across <span data-config="serviceArea">Your City &amp; surrounding suburbs</span>.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-display text-xs tracking-[0.22em] uppercase text-stage-ivory mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-sm text-stage-muted">
+            <li><a href="#services" class="hover:text-stage-gold-light transition-colors">Services</a></li>
+            <li><a href="#packages" class="hover:text-stage-gold-light transition-colors">Packages</a></li>
+            <li><a href="#gallery" class="hover:text-stage-gold-light transition-colors">Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-stage-gold-light transition-colors">Reviews</a></li>
+            <li><a href="#faq" class="hover:text-stage-gold-light transition-colors">FAQ</a></li>
+            <li><a href="#contact" class="hover:text-stage-gold-light transition-colors">Book a Detail</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Social Placeholders -->
+        <div>
+          <h3 class="font-display text-xs tracking-[0.22em] uppercase text-stage-ivory mb-4">Contact</h3>
+          <ul class="space-y-2 text-sm text-stage-muted mb-5">
+            <li>
+              <a href="tel:+61421501803" data-config-href="phoneHref" class="text-stage-ivory hover:text-stage-gold-light tabular-nums">
+                <span data-config="phoneDisplay">0421 501 803</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:info@yourdomain.com.au" data-config-href="emailHref" data-config="email" class="hover:text-stage-gold-light break-all">
+                info@yourdomain.com.au
+              </a>
+            </li>
+            <!-- ABN PLACEHOLDER: Edit in SITE_CONFIG or here -->
+            <li class="text-xs text-stage-muted pt-1 tabular-nums">
+              ABN: <span data-config="abn">00 000 000 000</span>
+            </li>
+          </ul>
+
+          <!-- Social Icon Placeholders (Update href URLs in SITE_CONFIG) -->
+          <div class="flex items-center gap-3">
+            <a data-social="facebook" href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded bg-stage-card border border-stage-ivory/15 flex items-center justify-center text-stage-muted hover:text-stage-gold hover:border-stage-gold transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 9H16V6h-2.5C11.6 6 10 7.6 10 9.5V11H8v3h2v7h3v-7h2.3l.7-3H13v-1.5c0-.3.2-.5.5-.5z"/></svg>
+            </a>
+            <a data-social="instagram" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded bg-stage-card border border-stage-ivory/15 flex items-center justify-center text-stage-muted hover:text-stage-gold hover:border-stage-gold transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a data-social="tiktok" href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-9 h-9 rounded bg-stage-card border border-stage-ivory/15 flex items-center justify-center text-stage-muted hover:text-stage-gold hover:border-stage-gold transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3a4.5 4.5 0 004.5 4.5V10a7 7 0 01-4.5-1.6V15a5.5 5.5 0 11-5.5-5.5c.3 0 .7 0 1 .1v2.8a2.7 2.7 0 101.8 2.6V3h2.7z"/></svg>
+            </a>
+            <a data-social="google" href="https://google.com" target="_blank" rel="noopener noreferrer" aria-label="Google Business Profile" class="w-9 h-9 rounded bg-stage-card border border-stage-ivory/15 flex items-center justify-center text-stage-muted hover:text-stage-gold hover:border-stage-gold transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stage-muted">
+        <p>&copy; 2026 Back-stage Detailing. All rights reserved.</p>
+        <p>Prices in AUD. Crafted for Australian roads.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       FLOATING MOBILE QUICK CONTACT BUTTONS (Call Now + Text Us)
+       Compact bottom-right action pair on mobile only (md:hidden)
+       ===================================================================== -->
+  <div class="md:hidden fixed bottom-4 right-4 z-40 flex items-center gap-2" aria-label="Quick contact">
+    <a
+      href="sms:+61421501803"
+      data-config-href="smsHref"
+      class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full bg-stage-card border border-stage-gold/55 text-stage-ivory shadow-lg text-xs font-display tracking-wider uppercase min-h-[42px]"
+      aria-label="Text Back-stage Detailing"
+    >
+      <svg class="w-3.5 h-3.5 text-stage-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+      </svg>
+      <span>Text Us</span>
+    </a>
+
+    <a
+      href="tel:+61421501803"
+      data-config-href="phoneHref"
+      class="btn-gold inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full shadow-lg text-xs font-display font-semibold tracking-wider uppercase min-h-[42px]"
+      aria-label="Call Back-stage Detailing now"
+    >
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+      </svg>
+      <span>Call Now</span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       VANILLA JAVASCRIPT — EDITABLE CONFIG + INTERACTIVE COMPONENTS
+       ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ===================================================================
+         1. EDITABLE BUSINESS CONFIGURATION (CUSTOMISE HERE)
+         Update these values once and they automatically sync across the page.
+         =================================================================== */
+      const SITE_CONFIG = {
+        businessName: 'Back-stage Detailing',
+        phoneDisplay: '0421 501 803',
+        phoneHref: 'tel:+61421501803',
+        smsHref: 'sms:+61421501803',
+        email: 'info@yourdomain.com.au',              // <-- EDIT: Your business email
+        serviceModel: 'Book your detail',             // <-- EDIT: e.g. "Mobile — we come to you" or "Workshop studio"
+        serviceArea: 'Your City & surrounding suburbs', // <-- EDIT: Your city / suburbs
+        abn: '00 000 000 000',                        // <-- EDIT: Your Australian Business Number
+        googleReviewUrl: 'https://g.page/r/YOUR-GOOGLE-REVIEW-LINK', // <-- EDIT: Your Google Review URL
+        prices: {
+          openingAct: '$149',                         // <-- EDIT: Opening Act AUD price
+          mainStage: '$299',                          // <-- EDIT: Main Stage AUD price
+          headliner: '$599'                           // <-- EDIT: Headliner AUD price
+        },
+        socialLinks: {
+          facebook: 'https://facebook.com',           // <-- EDIT: Your Facebook URL
+          instagram: 'https://instagram.com',         // <-- EDIT: Your Instagram URL
+          tiktok: 'https://tiktok.com',               // <-- EDIT: Your TikTok URL
+          google: 'https://google.com'                // <-- EDIT: Your Google Business Profile URL
+        }
+      };
+
+      // Apply config values across DOM bindings
+      document.querySelectorAll('[data-config]').forEach(function (el) {
+        const key = el.getAttribute('data-config');
+        if (key && SITE_CONFIG[key]) {
+          el.textContent = SITE_CONFIG[key];
+        }
+      });
+
+      document.querySelectorAll('[data-config-href]').forEach(function (el) {
+        const key = el.getAttribute('data-config-href');
+        if (key === 'emailHref') {
+          el.setAttribute('href', 'mailto:' + SITE_CONFIG.email);
+        } else if (key && SITE_CONFIG[key]) {
+          el.setAttribute('href', SITE_CONFIG[key]);
+        }
+      });
+
+      document.querySelectorAll('[data-price]').forEach(function (el) {
+        const tier = el.getAttribute('data-price');
+        if (tier && SITE_CONFIG.prices[tier]) {
+          el.textContent = SITE_CONFIG.prices[tier];
+        }
+      });
+
+      document.querySelectorAll('[data-social]').forEach(function (el) {
+        const net = el.getAttribute('data-social');
+        if (net && SITE_CONFIG.socialLinks[net]) {
+          el.setAttribute('href', SITE_CONFIG.socialLinks[net]);
+        }
+      });
+
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ===================================================================
+         2. CURTAIN REVEAL ANIMATION ON PAGE LOAD
+         =================================================================== */
+      const curtainOverlay = document.getElementById('curtain-overlay');
+      if (curtainOverlay) {
+        if (reducedMotion) {
+          curtainOverlay.remove();
+        } else {
+          window.requestAnimationFrame(function () {
+            setTimeout(function () {
+              curtainOverlay.classList.add('is-open');
+              setTimeout(function () {
+                curtainOverlay.style.display = 'none';
+              }, 1100);
+            }, 120);
+          });
+        }
+      }
+
+      /* ===================================================================
+         3. MOBILE NAVIGATION DRAWER
+         =================================================================== */
+      const menuBtn = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      function setMenuState(open) {
+        if (!menuBtn || !mobileDrawer) return;
+        menuBtn.setAttribute('aria-expanded', String(open));
+        mobileDrawer.classList.toggle('hidden', !open);
+        if (iconOpen && iconClose) {
+          iconOpen.classList.toggle('hidden', open);
+          iconClose.classList.toggle('hidden', !open);
+        }
+      }
+
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+          setMenuState(!isOpen);
+        });
+
+        mobileDrawer.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMenuState(false);
+          });
+        });
+      }
+
+      /* ===================================================================
+         4. SCROLL REVEAL & STAT COUNTER ANIMATION
+         =================================================================== */
+      const revealEls = document.querySelectorAll('.reveal-on-scroll');
+      if ('IntersectionObserver' in window && !reducedMotion) {
+        const revealObserver = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+
+        // Stat counters
+        const counters = document.querySelectorAll('.stat-counter');
+        const counterObserver = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.getAttribute('data-target') || '0', 10);
+            const suffix = el.getAttribute('data-suffix') || '';
+            const duration = 900;
+            const start = performance.now();
+
+            function step(now) {
+              const progress = Math.min((now - start) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = Math.round(eased * target) + suffix;
+              if (progress < 1) {
+                requestAnimationFrame(step);
+              }
+            }
+            requestAnimationFrame(step);
+            obs.unobserve(el);
+          });
+        }, { threshold: 0.4 });
+
+        counters.forEach(function (c) {
+          counterObserver.observe(c);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      /* ===================================================================
+         5. SERVICE / PACKAGE PRE-SELECTION -> SCROLL TO BOOKING FORM
+         =================================================================== */
+      const serviceSelect = document.getElementById('booking-service');
+      const contactSection = document.getElementById('contact');
+      document.querySelectorAll('[data-select-service]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const val = btn.getAttribute('data-select-service');
+          if (serviceSelect && val) {
+            serviceSelect.value = val;
+          }
+          if (contactSection) {
+            contactSection.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+            setTimeout(function () {
+              const nameInput = document.getElementById('booking-name');
+              if (nameInput) nameInput.focus({ preventScroll: true });
+            }, 350);
+          }
+        });
+      });
+
+      /* ===================================================================
+         6. DRAGGABLE BEFORE / AFTER COMPARISON SLIDER
+         =================================================================== */
+      const sliderContainer = document.getElementById('ba-slider');
+      const beforeLayer = document.getElementById('ba-before-layer');
+      const handleLine = document.getElementById('ba-handle-line');
+      const handleBtn = document.getElementById('ba-handle-btn');
+
+      if (sliderContainer && beforeLayer && handleLine && handleBtn) {
+        let sliderPercent = 50;
+        let isDragging = false;
+
+        function setSliderPosition(pct) {
+          sliderPercent = Math.max(5, Math.min(95, pct));
+          beforeLayer.style.clipPath = 'inset(0 ' + (100 - sliderPercent) + '% 0 0)';
+          handleLine.style.left = sliderPercent + '%';
+          handleBtn.setAttribute('aria-valuenow', String(Math.round(sliderPercent)));
+        }
+
+        function updateFromClientX(clientX) {
+          const rect = sliderContainer.getBoundingClientRect();
+          const pct = ((clientX - rect.left) / rect.width) * 100;
+          setSliderPosition(pct);
+        }
+
+        sliderContainer.addEventListener('pointerdown', function (e) {
+          isDragging = true;
+          sliderContainer.setPointerCapture(e.pointerId);
+          updateFromClientX(e.clientX);
+        });
+
+        sliderContainer.addEventListener('pointermove', function (e) {
+          if (!isDragging) return;
+          updateFromClientX(e.clientX);
+        });
+
+        sliderContainer.addEventListener('pointerup', function () {
+          isDragging = false;
+        });
+
+        sliderContainer.addEventListener('pointercancel', function () {
+          isDragging = false;
+        });
+
+        handleBtn.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            setSliderPosition(sliderPercent - 4);
+          } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            setSliderPosition(sliderPercent + 4);
+          }
+        });
+      }
+
+      /* ===================================================================
+         7. REVIEWS CAROUSEL
+         =================================================================== */
+      const reviewsTrack = document.getElementById('reviews-track');
+      const reviewPrev = document.getElementById('review-prev');
+      const reviewNext = document.getElementById('review-next');
+      const reviewDots = document.querySelectorAll('.review-dot');
+      let currentReview = 0;
+      const totalReviews = 3;
+
+      function goToReview(index) {
+        currentReview = (index + totalReviews) % totalReviews;
+        if (reviewsTrack) {
+          reviewsTrack.style.transform = 'translateX(-' + (currentReview * 100) + '%)';
+        }
+        reviewDots.forEach(function (dot, i) {
+          const active = i === currentReview;
+          dot.setAttribute('aria-selected', String(active));
+          dot.classList.toggle('bg-stage-gold', active);
+          dot.classList.toggle('w-7', active);
+          dot.classList.toggle('bg-stage-ivory/25', !active);
+          dot.classList.toggle('w-2.5', !active);
+        });
+      }
+
+      if (reviewPrev) {
+        reviewPrev.addEventListener('click', function () {
+          goToReview(currentReview - 1);
+        });
+      }
+      if (reviewNext) {
+        reviewNext.addEventListener('click', function () {
+          goToReview(currentReview + 1);
+        });
+      }
+      reviewDots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          const idx = parseInt(dot.getAttribute('data-review-dot') || '0', 10);
+          goToReview(idx);
+        });
+      });
+
+      /* ===================================================================
+         8. FAQ ACCORDION
+         =================================================================== */
+      const faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panel = trigger.nextElementSibling;
+          const icon = trigger.querySelector('.faq-icon');
+
+          // Close all others for clean single-focus reading
+          faqTriggers.forEach(function (other) {
+            if (other !== trigger) {
+              other.setAttribute('aria-expanded', 'false');
+              if (other.nextElementSibling) other.nextElementSibling.classList.add('hidden');
+              const otherIcon = other.querySelector('.faq-icon');
+              if (otherIcon) otherIcon.textContent = '+';
+            }
+          });
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          if (panel) panel.classList.toggle('hidden', isExpanded);
+          if (icon) icon.innerHTML = isExpanded ? '+' : '&minus;';
+        });
+      });
+
+      /* ===================================================================
+         9. BOOKING FORM VALIDATION + MAILTO FALLBACK
+         =================================================================== */
+      const bookingForm = document.getElementById('booking-form');
+      const bookingSuccess = document.getElementById('booking-success');
+      const bookingSummary = document.getElementById('booking-success-summary');
+      const mailtoFallback = document.getElementById('booking-mailto-fallback');
+      const dateInput = document.getElementById('booking-date');
+
+      // Set minimum date to today
+      if (dateInput) {
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const dd = String(today.getDate()).padStart(2, '0');
+        dateInput.setAttribute('min', yyyy + '-' + mm + '-' + dd);
+      }
+
+      function showFieldError(fieldId, errorId, message) {
+        const field = document.getElementById(fieldId);
+        const err = document.getElementById(errorId);
+        if (field) {
+          field.classList.toggle('border-red-500', Boolean(message));
+          field.setAttribute('aria-invalid', message ? 'true' : 'false');
+        }
+        if (err) {
+          err.textContent = message || '';
+          err.classList.toggle('hidden', !message);
+        }
+      }
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          const name = document.getElementById('booking-name').value.trim();
+          const phone = document.getElementById('booking-phone').value.trim();
+          const email = document.getElementById('booking-email').value.trim();
+          const vehicle = document.getElementById('booking-vehicle').value.trim();
+          const service = document.getElementById('booking-service').value.trim();
+          const date = document.getElementById('booking-date').value.trim();
+          const suburb = document.getElementById('booking-suburb').value.trim();
+          const message = document.getElementById('booking-message').value.trim();
+
+          let valid = true;
+
+          if (name.length < 2) {
+            showFieldError('booking-name', 'error-name', 'Please enter your full name.');
+            valid = false;
+          } else {
+            showFieldError('booking-name', 'error-name', '');
+          }
+
+          const cleanedPhone = phone.replace(/[\s()-]/g, '');
+          if (!/^(\+?61|0)[2-478]\d{8}$/.test(cleanedPhone) && cleanedPhone.length < 8) {
+            showFieldError('booking-phone', 'error-phone', 'Please enter a valid Australian phone number.');
+            valid = false;
+          } else {
+            showFieldError('booking-phone', 'error-phone', '');
+          }
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showFieldError('booking-email', 'error-email', 'Please enter a valid email address.');
+            valid = false;
+          } else {
+            showFieldError('booking-email', 'error-email', '');
+          }
+
+          if (vehicle.length < 2) {
+            showFieldError('booking-vehicle', 'error-vehicle', 'Please enter your vehicle make and model.');
+            valid = false;
+          } else {
+            showFieldError('booking-vehicle', 'error-vehicle', '');
+          }
+
+          if (!service) {
+            showFieldError('booking-service', 'error-service', 'Please select a service or package.');
+            valid = false;
+          } else {
+            showFieldError('booking-service', 'error-service', '');
+          }
+
+          if (!date) {
+            showFieldError('booking-date', 'error-date', 'Please choose a preferred date.');
+            valid = false;
+          } else {
+            showFieldError('booking-date', 'error-date', '');
+          }
+
+          if (suburb.length < 2) {
+            showFieldError('booking-suburb', 'error-suburb', 'Please enter your suburb or address.');
+            valid = false;
+          } else {
+            showFieldError('booking-suburb', 'error-suburb', '');
+          }
+
+          if (!valid) return;
+
+          const subject = 'Booking Request: ' + service + ' (' + vehicle + ')';
+          const bodyLines = [
+            'Hi Back-stage Detailing,',
+            '',
+            'I would like to book a detail:',
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'Email: ' + email,
+            'Vehicle: ' + vehicle,
+            'Service / Package: ' + service,
+            'Preferred Date: ' + date,
+            'Suburb / Address: ' + suburb,
+            'Notes: ' + (message || 'None')
+          ];
+          const mailtoUrl =
+            'mailto:' +
+            encodeURIComponent(SITE_CONFIG.email) +
+            '?subject=' +
+            encodeURIComponent(subject) +
+            '&body=' +
+            encodeURIComponent(bodyLines.join('\n'));
+
+          if (bookingSummary) {
+            bookingSummary.textContent =
+              'Thanks, ' +
+              name +
+              '! Your request for ' +
+              service +
+              ' (' +
+              vehicle +
+              ') on ' +
+              date +
+              ' in ' +
+              suburb +
+              ' is prepared. Click "Open in Email App" below to send it directly to ' +
+              SITE_CONFIG.email +
+              ', or call us on ' +
+              SITE_CONFIG.phoneDisplay +
+              '.';
+          }
+
+          if (mailtoFallback) {
+            mailtoFallback.setAttribute('href', mailtoUrl);
+          }
+
+          if (bookingSuccess) {
+            bookingSuccess.classList.remove('hidden');
+            bookingSuccess.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'nearest' });
+          }
+
+          // Trigger mailto fallback automatically in a hidden anchor click
+          window.location.href = mailtoUrl;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
