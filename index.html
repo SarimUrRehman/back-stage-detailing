@@ -531,35 +531,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Service 1 -->
-          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
-            <div>
-              <div class="flex items-center justify-between mb-5">
-                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 6.4 6 10.5a6 6 0 11-12 0C6 9.4 12 3 12 3z" />
-                  </svg>
-                </span>
-                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">01</span>
-              </div>
-              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
-                Hand Wash &amp; Dry
-              </h3>
-              <p class="text-sm text-stage-muted leading-relaxed mb-6">
-                Snow foam pre-wash, gentle two-bucket contact wash, wheel barrels, arches, and plush blower-assisted microfibre dry for swirl-free gloss.
-              </p>
-            </div>
-            <button
-              type="button"
-              data-select-service="Hand Wash & Dry"
-              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
-            >
-              <span>Book this service</span>
-              <span aria-hidden="true">&rarr;</span>
-            </button>
-          </article>
-
-          <!-- Service 2 -->
+          <!-- Service 1: Interior Detail -->
           <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between mb-5">
@@ -568,18 +540,18 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M4 17l6-6m0 0l2-7 5 5-7 2zm0 0l4 4m4 3H5" />
                   </svg>
                 </span>
-                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">02</span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">01</span>
               </div>
               <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
-                Interior Deep Clean
+                Interior Detail
               </h3>
               <p class="text-sm text-stage-muted leading-relaxed mb-6">
-                Thorough vacuuming, steam sanitisation, carpet and fabric extraction, leather cleansing with satin conditioning, and streak-free interior glass.
+                Full cabin vacuum, steam sanitisation, dashboard and console detailing, air vents, carpets, and satin-conditioned leather or trim.
               </p>
             </div>
             <button
               type="button"
-              data-select-service="Interior Deep Clean"
+              data-select-service="Interior Detail"
               class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
             >
               <span>Book this service</span>
@@ -587,27 +559,55 @@
             </button>
           </article>
 
-          <!-- Service 3 -->
+          <!-- Service 2: Exterior Wash & Hand Dry -->
           <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between mb-5">
                 <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.1 5.6L20 9.3l-4.4 4.1 1.3 5.9L12 16.4l-4.9 2.9 1.3-5.9L4 9.3l5.9-.7L12 3z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 6.4 6 10.5a6 6 0 11-12 0C6 9.4 12 3 12 3z" />
+                  </svg>
+                </span>
+                <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">02</span>
+              </div>
+              <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
+                Exterior Wash &amp; Hand Dry
+              </h3>
+              <p class="text-sm text-stage-muted leading-relaxed mb-6">
+                Snow foam pre-wash, gentle two-bucket contact wash, safe bug and grime removal, and plush microfibre hand dry for swirl-free gloss.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-select-service="Exterior Wash & Hand Dry"
+              class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
+            >
+              <span>Book this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Service 3: Door Jambs -->
+          <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 4h10a2 2 0 012 2v12a2 2 0 01-2 2H5V4zm10 8h.01M17 7l3 2v6l-3 2" />
                   </svg>
                 </span>
                 <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">03</span>
               </div>
               <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
-                Full Interior + Exterior Detail
+                Door Jambs
               </h3>
               <p class="text-sm text-stage-muted leading-relaxed mb-6">
-                Our complete cabin and bodywork reset: iron decontamination, clay bar treatment, gloss sealant, and full interior rejuvenation from roof lining to sills.
+                Detailed degreasing, soft-bristle agitating, and clean wipe-down of all door jambs, sills, hinges, boot channels, and fuel flap recesses.
               </p>
             </div>
             <button
               type="button"
-              data-select-service="Full Interior + Exterior Detail"
+              data-select-service="Door Jambs"
               class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
             >
               <span>Book this service</span>
@@ -615,29 +615,28 @@
             </button>
           </article>
 
-          <!-- Service 4 -->
+          <!-- Service 4: Windows Clean -->
           <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between mb-5">
                 <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="7" />
-                    <circle cx="12" cy="12" r="2.5" />
-                    <path stroke-linecap="round" d="M12 2v3m0 14v3M2 12h3m14 0h3" />
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path stroke-linecap="round" d="M8 14l5-5m-1 5l4-4" />
                   </svg>
                 </span>
                 <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">04</span>
               </div>
               <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
-                Paint Correction &amp; Polish
+                Windows Clean
               </h3>
               <p class="text-sm text-stage-muted leading-relaxed mb-6">
-                Single or multi-stage machine polishing under high-CRI inspection lighting to permanently remove swirl marks, haze, and light clearcoat defects.
+                Crystal-clear, streak-free inside and out glass cleaning across windscreens, side windows, mirrors, and rear glass for razor-sharp visibility.
               </p>
             </div>
             <button
               type="button"
-              data-select-service="Paint Correction & Polish"
+              data-select-service="Windows Clean"
               class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
             >
               <span>Book this service</span>
@@ -645,7 +644,7 @@
             </button>
           </article>
 
-          <!-- Service 5 -->
+          <!-- Service 5: Plastic Restoration -->
           <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between mb-5">
@@ -657,15 +656,15 @@
                 <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">05</span>
               </div>
               <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
-                Ceramic Coating
+                Plastic Restoration
               </h3>
               <p class="text-sm text-stage-muted leading-relaxed mb-6">
-                Long-term SiO2 protection engineered for harsh Australian UV rays, bird droppings, and road grime—delivering hydrophobic beading and deep gloss.
+                Deep trim decontamination and UV-rich restoration to revive sun-faded exterior plastics, bumper mouldings, wheel arches, and mirror surrounds.
               </p>
             </div>
             <button
               type="button"
-              data-select-service="Ceramic Coating"
+              data-select-service="Plastic Restoration"
               class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
             >
               <span>Book this service</span>
@@ -673,27 +672,29 @@
             </button>
           </article>
 
-          <!-- Service 6 -->
+          <!-- Service 6: Tyre Shine -->
           <article class="stage-card rounded-lg p-7 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between mb-5">
                 <span class="w-11 h-11 rounded bg-stage-bg border border-stage-gold/30 flex items-center justify-center text-stage-gold" aria-hidden="true">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 18a6 6 0 010-12h3c3.3 0 6 2.7 6 6s-2.7 6-6 6H9zm7-9l4-1m-4 4h5m-5 3l4 1" />
+                    <circle cx="12" cy="12" r="8" />
+                    <circle cx="12" cy="12" r="3" />
+                    <path stroke-linecap="round" d="M12 4v5m0 6v5M4 12h5m6 0h5" />
                   </svg>
                 </span>
                 <span class="font-display text-xs tracking-[0.2em] text-stage-muted tabular-nums">06</span>
               </div>
               <h3 class="font-display font-semibold text-xl tracking-wide text-stage-ivory uppercase mb-2.5">
-                Headlight Restoration
+                Tyre Shine
               </h3>
               <p class="text-sm text-stage-muted leading-relaxed mb-6">
-                Multi-grit wet sanding, optical polishing, and UV-resistant sealant to eliminate yellowing and oxidation—restoring crisp night visibility and safety.
+                Thorough wheel and sidewall scrub finished with a sling-free, rich satin tyre dressing that keeps rubber dark, nourished, and clean.
               </p>
             </div>
             <button
               type="button"
-              data-select-service="Headlight Restoration"
+              data-select-service="Tyre Shine"
               class="inline-flex items-center gap-2 text-xs font-display tracking-widest uppercase text-stage-gold hover:text-stage-gold-light transition-colors self-start py-1"
             >
               <span>Book this service</span>
@@ -1541,12 +1542,12 @@
                     <option value="Opening Act Package">Opening Act Package (Essential)</option>
                     <option value="Main Stage Package">Main Stage Package (Most Popular)</option>
                     <option value="Headliner Package">Headliner Package (Ultimate)</option>
-                    <option value="Hand Wash & Dry">Hand Wash &amp; Dry</option>
-                    <option value="Interior Deep Clean">Interior Deep Clean</option>
-                    <option value="Full Interior + Exterior Detail">Full Interior + Exterior Detail</option>
-                    <option value="Paint Correction & Polish">Paint Correction &amp; Polish</option>
-                    <option value="Ceramic Coating">Ceramic Coating</option>
-                    <option value="Headlight Restoration">Headlight Restoration</option>
+                    <option value="Interior Detail">Interior Detail</option>
+                    <option value="Exterior Wash & Hand Dry">Exterior Wash &amp; Hand Dry</option>
+                    <option value="Door Jambs">Door Jambs</option>
+                    <option value="Windows Clean">Windows Clean</option>
+                    <option value="Plastic Restoration">Plastic Restoration</option>
+                    <option value="Tyre Shine">Tyre Shine</option>
                   </select>
                   <p id="error-service" class="hidden mt-1.5 text-xs text-red-400" role="alert"></p>
                 </div>
